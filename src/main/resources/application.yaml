@@ -10,5 +10,5 @@ spring:
       port: 6379
 
 rate-limit:
-  max-requests: 5
+  max-requests: 10
   window-seconds: 60
