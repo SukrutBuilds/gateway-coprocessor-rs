@@ -11,4 +11,4 @@ spring:
 
 rate-limit:
   max-requests: 10
-  window-seconds: 60
+  window-seconds: 65
